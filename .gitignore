@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+backend/node_modules/
+
+# logs
+*.log
+
+# builds
+dist/
+dist-ssr/
+
+# env
+.env
+.env.*.local
+
+# editor
+.vscode/
+.idea
+
+# OS
+.DS_Store
